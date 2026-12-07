@@ -2,7 +2,7 @@
 
 Cara membuat konten media sosial dengan bantuan AI, dari ide sampai terjadwal, tanpa kehilangan kendali atas kualitas. Ditulis dari sistem yang dipakai sungguhan untuk akun edukasi pajak dan keuangan, lalu disederhanakan supaya bisa ditiru.
 
-> **Status: draf.** Isi masih dalam peninjauan penulis. Semua contoh memakai data fiktif.
+> **Status: draf awal.** Semua contoh memakai data fiktif.
 
 ## Alur besar
 ```
@@ -31,4 +31,4 @@ Konten/
 `_sistem` berisi skrip dan `.env`. Isinya tidak pernah masuk GitHub.
 
 ## Lisensi
-Belum ditentukan, menunggu keputusan penulis.
+MIT, lihat [LICENSE](LICENSE).
