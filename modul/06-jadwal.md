@@ -11,3 +11,6 @@ Aturan emas: AI tidak pernah mengetik `YA` dan tidak memanggil API tulis atas na
 Untuk impor massal, siapkan berkas xlsx dengan kolom Post, Type, Title, Description, Media, Schedule, Topic, Delay, Account.
 
 **Verifikasi:** konten salah sengaja (tanpa `LOLOS`) ditolak skrip.
+
+## Studi kasus
+Lihat contoh lengkap di [studi-kasus/zahlearn/06-jadwal.contoh.csv](../studi-kasus/zahlearn/06-jadwal.contoh.csv). Semua isi adalah ilustrasi.

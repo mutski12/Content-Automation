@@ -7,3 +7,6 @@
 - Simpan urutan slide dalam satu gambar ringkasan untuk review cepat.
 
 **Verifikasi:** semua slide terbaca di layar ponsel, tanpa teks terpotong.
+
+## Studi kasus
+Lihat contoh lengkap di [studi-kasus/zahlearn/03-visual-token-dan-slide.md](../studi-kasus/zahlearn/03-visual-token-dan-slide.md). Semua isi adalah ilustrasi.

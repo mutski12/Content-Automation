@@ -9,3 +9,6 @@
 - Simpan di folder konten: `naskah-dan-QC.md`, `caption-carousel.txt`, `caption-reel.txt`.
 
 **Verifikasi:** setiap klaim faktual punya sumber yang bisa kamu tunjuk.
+
+## Studi kasus
+Lihat contoh lengkap di [studi-kasus/zahlearn/02-naskah-carousel.contoh.md](../studi-kasus/zahlearn/02-naskah-carousel.contoh.md). Semua isi adalah ilustrasi.

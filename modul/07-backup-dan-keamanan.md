@@ -13,3 +13,6 @@
 - Pindai pola kunci sebelum push. Kalau ketemu, berhenti.
 
 **Verifikasi:** `git ls-files` tidak memuat `.env`, ID akun, atau media berat.
+
+## Studi kasus
+Lihat contoh lengkap di [studi-kasus/zahlearn/07-struktur-repo.md](../studi-kasus/zahlearn/07-struktur-repo.md). Semua isi adalah ilustrasi.

@@ -22,6 +22,9 @@ Prinsip utama: AI menyiapkan, **manusia yang menyetujui**. Tidak ada postingan y
 | 06 | [Jadwal](modul/06-jadwal.md) | Antrian, pratinjau, gerbang persetujuan |
 | 07 | [Backup dan keamanan](modul/07-backup-dan-keamanan.md) | Repo, `.gitignore`, rahasia |
 
+## Studi kasus
+[studi-kasus/zahlearn](studi-kasus/zahlearn/00-profil.md): satu akun contoh dari brand sampai jadwal.
+
 ## Struktur folder yang disarankan
 ```
 Konten/
