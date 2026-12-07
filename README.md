@@ -28,7 +28,7 @@ Prinsip utama: AI menyiapkan, **manusia yang menyetujui**. Tidak ada postingan y
 ## Struktur folder yang disarankan
 ```
 Konten/
-  Drafts/   PJK-001_carousel_judul/ (naskah, caption, slide, reel)
+  Drafts/   AKN-001_carousel_judul/ (naskah, caption, slide, reel)
   Jadwal/   1 - Antrian, 2 - Terjadwal, 3 - Selesai, _sistem
 ```
 `_sistem` berisi skrip dan `.env`. Isinya tidak pernah masuk GitHub.
