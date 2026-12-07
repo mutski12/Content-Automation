@@ -22,6 +22,8 @@ Prinsip utama: AI menyiapkan, **manusia yang menyetujui**. Tidak ada postingan y
 | 06 | [Jadwal](modul/06-jadwal.md) | Antrian, pratinjau, gerbang persetujuan |
 | 07 | [Backup dan keamanan](modul/07-backup-dan-keamanan.md) | Repo, `.gitignore`, rahasia |
 
+Penjelasan teknis (apa, cara kerja, kenapa, kalau salah) tiap modul ada di [penjelasan-teknis.md](penjelasan-teknis.md).
+
 ## Struktur folder yang disarankan
 ```
 Konten/
